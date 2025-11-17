@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MakakapCafe.</title>
+  <link rel="icon" href="MakakapCafe_logo-removebg-preview.png">
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background-color: #1c1c1c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  width: 90%;
+  max-width: 1000px;
+  height: 600px;
+  background-color: #222;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.image-section {
+  width: 50%;
+  background-color: #333;
+}
+
+.image-section img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.login-section {
+  width: 50%;
+  background-color: #111;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 320px;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo .coffee-icon {
+  font-size: 40px;
+}
+
+.logo h2 {
+  font-size: 26px;
+  color: #fff;
+}
+
+.logo h2 span {
+  color: #c9b37e;
+}
+
+h3 {
+  font-size: 16px;
+  margin-bottom: 25px;
+  text-align: center;
+  line-height: 1.4;
+}
+
+label {
+  font-size: 13px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #222;
+  color: #fff;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field .eye {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  cursor: pointer;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.options a {
+  color: #c9b37e;
+  text-decoration: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #f5f5f5;
+  color: #222;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ddd;
+}
+
+.divider {
+  text-align: center;
+  margin: 20px 0;
+  color: #aaa;
+  font-size: 13px;
+}
+
+.google-btn {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+.google-btn:hover {
+  background: #333;
+}
+
+.signup {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+.signup a {
+  color: #c9b37e;
+  text-decoration: none;
+}
+
+</style>
+<body>
+  <div class="container">
+    <div class="image-section">
+      <img src="kapi.png" alt="Coffee Beans" />
+    </div>
+    <div class="login-section">
+      <div class="login-box">
+        <div class="logo">
+          <img src="MakakapCafe_logo-removebg-preview.png" width="100px" height="100px">
+          <h2>Makakap<span>Cafe.</span></h2>
+        </div>
+
+        <h3>Welcome Back, Please login to your account</h3>
+
+        <form>
+          <label>Email address</label>
+          <input type="email" placeholder="Email" required />
+
+          <label>Password</label>
+          <div class="password-field">
+            <input type="password" placeholder="Password" required />
+            <span class="eye">👁️</span>
+          </div>
+
+          <div class="options">
+            <label><input type="checkbox" checked /> Remember me</label>
+            <a href="#">Forgot password?</a>
+          </div>
+
+          <button type="submit">Sign In</button>
+
+
+        </form>
+
+        <p class="signup">Don't have an account? <a href="signup.html">Sign up</a></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

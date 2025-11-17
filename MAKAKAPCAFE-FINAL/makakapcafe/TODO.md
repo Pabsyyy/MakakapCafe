@@ -1,0 +1,7 @@
+- [x] Add 'Stocks' link to sidebar nav in admin_dashboard.php
+- [x] Add stocks content section with table displaying products and stock
+- [x] Add form with input fields for editing stock and submit button
+- [x] Add PHP code to fetch all products from database
+- [x] Add PHP code to handle POST request for updating stock
+- [x] Add AJAX for real-time stock updates without page reload
+- [x] Test the functionality
